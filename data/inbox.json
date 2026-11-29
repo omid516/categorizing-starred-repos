@@ -4038,6 +4038,16 @@
       "topics": [],
       "stars": 14,
       "readme_snippet": "# WEEX Agent Skills\n\n[中文版本](README.zh-CN.md)\n\nThis repository provides WEEX skill installation paths for Codex, Claude Code, Cursor, GitHub Copilot, and OpenClaw. The local installer covers the first four hosts. OpenClaw uses a fixed local Git checkout with skill-directory symlinks, managed by the repository's update script.\n\nAfter installing the skills, you can ask your AI tool to check WEEX market data, review account state, collect trading history, preview order risk, create an automated monitor, or analyze WEEX trading records. For normal use, you do not need to run the Python scripts directly. Start from the skill name in chat.\n\nA skill is an add-on instruction package for your AI tool. Mentioning `$weex-trader-skill`, `$weex-analysis-skill`, `$weex-monitor-skill`, or `$weex-partner-skill` tells the AI which WEEX workflow to use.\n\n## Start Here\n\n1. Recommended: ask your AI tool to install the skills for you:\n\n```text\nInstall all WEEX Agent Skills from https://github.com/weex-labs/"
+    },
+    {
+      "id": 1426842914,
+      "repo": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "Not specified",
+      "topics": [],
+      "stars": 2040,
+      "readme_snippet": "# Gemini DemoLab\n\nA library of creative, frontend, and experimental agent skills from the Gemini team.\n\n## About\n\n[Skills](https://agentskills.io/) are a lightweight, open technique for giving\nyour coding agent reusable craft, design direction, and workflow guidance right\nwhen a task needs them - without bloating every prompt.\n\nThis repository hosts skills built and tested by the Gemini team for designing\nand building standout apps, web interfaces, and interactive demos.\n\n## Skills in this repo\n\n| Skill | Description |\n| :--- | :--- |\n| [`deep-research`](skills/deep-research) | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports. |\n| [`gemini-frontend-design`](skills/gemini-frontend-design) | Design and build polished websites and web apps tailored to the brief. Covers opening screen format, layout, color, typography, custom imagery, copy, and motion when creating or redesign"
     }
   ]
 }
