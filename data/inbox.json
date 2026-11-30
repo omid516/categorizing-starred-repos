@@ -4048,6 +4048,32 @@
       "topics": [],
       "stars": 2040,
       "readme_snippet": "# Gemini DemoLab\n\nA library of creative, frontend, and experimental agent skills from the Gemini team.\n\n## About\n\n[Skills](https://agentskills.io/) are a lightweight, open technique for giving\nyour coding agent reusable craft, design direction, and workflow guidance right\nwhen a task needs them - without bloating every prompt.\n\nThis repository hosts skills built and tested by the Gemini team for designing\nand building standout apps, web interfaces, and interactive demos.\n\n## Skills in this repo\n\n| Skill | Description |\n| :--- | :--- |\n| [`deep-research`](skills/deep-research) | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports. |\n| [`gemini-frontend-design`](skills/gemini-frontend-design) | Design and build polished websites and web apps tailored to the brief. Covers opening screen format, layout, color, typography, custom imagery, copy, and motion when creating or redesign"
+    },
+    {
+      "id": 1334689502,
+      "repo": "madebymustafa/design-taste",
+      "url": "https://github.com/madebymustafa/design-taste",
+      "description": "24 open-source agent skills that turn taste into instructions — ten genre identities, each proven by a same-brief before/after demo",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "css",
+        "cursor",
+        "design-systems",
+        "design-tokens",
+        "frontend",
+        "llm",
+        "opencode",
+        "prompt-engineering",
+        "ui-design",
+        "ux",
+        "web-design"
+      ],
+      "stars": 240,
+      "readme_snippet": "# design-taste\n\n### Agent skills that make AI-generated interfaces look *designed*, not *generated*.\n\nEvery AI coding agent — Claude Code, Codex, Cursor, opencode — defaults to the same look: indigo-purple gradients, a centered hero, three feature cards, Inter, `slate-900`, `rounded-2xl`. Open any AI-built landing page and you can name the template in one glance.\n\nIt's not the model's fault. It's **taste** — and taste isn't in the training data.\n\nThis repo puts it back: **24 skills** (and counting) that teach your agent to read the brief, pick a design direction deliberately, and avoid the patterns that scream \"AI-generated.\"\n\n---\n\n![The same brief, built twice — a default agent, then the cinematic-motion skill.](media/cinematic-motion-demo.gif)\n\n*Same brief, twice: a default agent — then the `cinematic-motion` skill. 39 seconds, one cut. [▶ Full film](https://raw.githubusercontent.com/madebymustafa/design-taste/main/media/cinematic-motion-demo.mp4)*\n\n---\n\n## Don't take our word for it"
     }
   ]
 }
