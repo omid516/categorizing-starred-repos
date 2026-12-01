@@ -4074,6 +4074,37 @@
       ],
       "stars": 240,
       "readme_snippet": "# design-taste\n\n### Agent skills that make AI-generated interfaces look *designed*, not *generated*.\n\nEvery AI coding agent — Claude Code, Codex, Cursor, opencode — defaults to the same look: indigo-purple gradients, a centered hero, three feature cards, Inter, `slate-900`, `rounded-2xl`. Open any AI-built landing page and you can name the template in one glance.\n\nIt's not the model's fault. It's **taste** — and taste isn't in the training data.\n\nThis repo puts it back: **24 skills** (and counting) that teach your agent to read the brief, pick a design direction deliberately, and avoid the patterns that scream \"AI-generated.\"\n\n---\n\n![The same brief, built twice — a default agent, then the cinematic-motion skill.](media/cinematic-motion-demo.gif)\n\n*Same brief, twice: a default agent — then the `cinematic-motion` skill. 39 seconds, one cut. [▶ Full film](https://raw.githubusercontent.com/madebymustafa/design-taste/main/media/cinematic-motion-demo.mp4)*\n\n---\n\n## Don't take our word for it"
+    },
+    {
+      "id": 1456590729,
+      "repo": "opensetlabs/openset-llm",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "avx512",
+        "cpu-inference",
+        "edge-ai",
+        "gguf",
+        "inference-engine",
+        "llama-cpp",
+        "llm",
+        "llm-inference",
+        "local-ai",
+        "local-llm",
+        "no-gpu",
+        "on-device-ai",
+        "openai-api",
+        "openai-compatible",
+        "quantization",
+        "qwen",
+        "self-hosted",
+        "speculative-decoding",
+        "ternary"
+      ],
+      "stars": 3013,
+      "readme_snippet": "<h1 align=\"center\">openset-llm</h1>\n\n<p align=\"center\"><b>Fast LLM inference on the hardware you already own. No GPU. 8 GB of RAM.</b></p>\n\n<p align=\"center\">First model: a 27B LLM at 17–20 tokens per second on a CPU-only machine with 8 cores and 8 GB of RAM, about 4× the next-fastest engine we tested.</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/opensetlabs\"><picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/open-set-labs-dark.svg\">\n    <img src=\"docs/open-set-labs.svg\" height=\"44\" alt=\"Open Set Labs\">\n  </picture></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/opensetlabs/openset-llm/releases/latest\"><img alt=\"Latest release\" src=\"https://img.shields.io/github/v/release/opensetlabs/openset-llm?label=release&color=brightgreen\"></a>\n  <img alt=\"Licence: MIT\" src=\"https://img.shields.io/badge/licence-MIT-blue\">\n  <img alt=\"Platform: Linux x86-64, AVX-512 or AVX2\" src=\"https://img.shields.io/badge/platform-Linux%20x86--64%20%C2%B7%20AVX--512%20or"
     }
   ]
 }
