@@ -4105,6 +4105,23 @@
       ],
       "stars": 3013,
       "readme_snippet": "<h1 align=\"center\">openset-llm</h1>\n\n<p align=\"center\"><b>Fast LLM inference on the hardware you already own. No GPU. 8 GB of RAM.</b></p>\n\n<p align=\"center\">First model: a 27B LLM at 17–20 tokens per second on a CPU-only machine with 8 cores and 8 GB of RAM, about 4× the next-fastest engine we tested.</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/opensetlabs\"><picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/open-set-labs-dark.svg\">\n    <img src=\"docs/open-set-labs.svg\" height=\"44\" alt=\"Open Set Labs\">\n  </picture></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/opensetlabs/openset-llm/releases/latest\"><img alt=\"Latest release\" src=\"https://img.shields.io/github/v/release/opensetlabs/openset-llm?label=release&color=brightgreen\"></a>\n  <img alt=\"Licence: MIT\" src=\"https://img.shields.io/badge/licence-MIT-blue\">\n  <img alt=\"Platform: Linux x86-64, AVX-512 or AVX2\" src=\"https://img.shields.io/badge/platform-Linux%20x86--64%20%C2%B7%20AVX--512%20or"
+    },
+    {
+      "id": 1469944654,
+      "repo": "ehsatn/EZcall",
+      "url": "https://github.com/ehsatn/EZcall",
+      "description": "Relay Android SIM calls, SMS and contacts to a nearby iPhone or Android over encrypted Bluetooth. | تماس، پیامک و مخاطبان اندروید روی گوشی دوم با بلوتوث رمزنگاری‌شده",
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "bluetooth-low-energy",
+        "ios",
+        "kotlin",
+        "sms",
+        "swiftui"
+      ],
+      "stars": 56,
+      "readme_snippet": "# ezcall\n\n[English website](https://ehsatn.github.io/EZcall/en.html) · [Releases](https://github.com/ehsatn/EZcall/releases) · [فارسی](README.fa.md)\n\n[<img src=\"docs/assets/readme/en-telegram.webp\" width=\"780\" alt=\"Join EZcall on Telegram for updates, setup guides and support\">](https://t.me/ezcallapp)\n\n[<img src=\"docs/assets/readme/en-sender.png\" width=\"157\" alt=\"Download Android Sender APK\">][download-sender] [<img src=\"docs/assets/readme/en-receiver.png\" width=\"157\" alt=\"Download Android Receiver APK\">][download-receiver] [<img src=\"docs/assets/readme/en-testflight.png\" width=\"151\" alt=\"Join TestFlight for iPhone\">][join-testflight]\n\n[<img src=\"docs/assets/readme/en-support.png\" width=\"161\" alt=\"Financial support\">](https://ehsatn.github.io/EZcall/en.html#support) [<img src=\"docs/assets/readme/en-star.png\" width=\"146\" alt=\"Star ezcall on GitHub\">](https://github.com/ehsatn/EZcall#start-of-content)\n\nezcall displays Android calls and SMS on an iPhone or a second Android phone and sync"
     }
   ]
 }
