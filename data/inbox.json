@@ -4162,6 +4162,23 @@
       "topics": [],
       "stars": 3436,
       "readme_snippet": "# mcpfs\n\nExpose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted tool as a shell command with named options or JSON input.\n\n**mcpfs is a developer demo and is not production ready. Only use it with MCP servers you trust.** Mounting a server processes its catalog immediately, before you open a file or run a tool. A slow or faulty server can delay startup for every server on the same mount.\n\n## Build\n\nFrom the repository root on Linux, build all three binaries with Rust and Cargo. The TLS backend needs a C compiler, `pkg-config`, and OpenSSL development headers.\n\n```sh\ncargo build --workspace --locked --release\n```\n\nThe binaries are `target/release/mcpfs-fusefs` (local mounts), `target/release/mcpfs-virtiofs` (VM backend), and `target/release/mcpfs` (guest helper).\n\n## Examples\n\nTo try mcpfs on a FUSE-capable host, run the singl"
+    },
+    {
+      "id": 1484975998,
+      "repo": "iw4p/ketab-ocr",
+      "url": "https://github.com/iw4p/ketab-ocr",
+      "description": "Ketab OCR – fast, accurate OCR for printed Persian text lines",
+      "language": "Python",
+      "topics": [
+        "farsi",
+        "ocr",
+        "onnx",
+        "persian",
+        "persian-ocr",
+        "text-recognition"
+      ],
+      "stars": 233,
+      "readme_snippet": "# Ketab OCR – Persian OCR for printed books\n\n[![PyPI](https://img.shields.io/pypi/v/ketab-ocr)](https://pypi.org/project/ketab-ocr/)\n[![Downloads](https://static.pepy.tech/badge/ketab-ocr)](https://pepy.tech/project/ketab-ocr)\n[![Monthly downloads](https://img.shields.io/pypi/dm/ketab-ocr)](https://pypistats.org/packages/ketab-ocr)\n[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-models-yellow)](https://huggingface.co/iw4p/ketab-ocr)\n\n**Models and benchmarks:** [huggingface.co/iw4p/ketab-ocr](https://huggingface.co/iw4p/ketab-ocr) · **Package:** [pypi.org/project/ketab-ocr](https://pypi.org/project/ketab-ocr/)\n\n**The most accurate open-source Persian OCR model, measured against the printed page.** Ketab OCR turns a scanned\nPersian book (PDF or page images) into an EPUB, a Word document, Markdown and a searchable PDF. It can also read\nsingle text lines.\n\n- **Small and local:** the reader has 5.6 M parameters and runs on a laptop CPU. All models are ONNX, so a plain\n  `pip inst"
     }
   ]
 }
