@@ -4236,6 +4236,16 @@
       ],
       "stars": 2386,
       "readme_snippet": "<div align=\"center\">\n\n# Antigravity Skill Vault\n\n**307 curated Agent Skills for Google Antigravity, with a targeted npm CLI.**\n\nInstall only the skills your project needs by name, tag, or curated bundle, keeping agent context lean and avoiding irrelevant auto-activation.\n\n[![npm version](https://img.shields.io/npm/v/@rmyndharis/antigravity-skills.svg?color=blue)](https://www.npmjs.com/package/@rmyndharis/antigravity-skills)\n[![npm downloads](https://img.shields.io/npm/dm/@rmyndharis/antigravity-skills.svg)](https://www.npmjs.com/package/@rmyndharis/antigravity-skills)\n[![Validate Skills](https://github.com/rmyndharis/antigravity-skills/actions/workflows/validate-skills.yml/badge.svg?branch=main)](https://github.com/rmyndharis/antigravity-skills/actions/workflows/validate-skills.yml)\n[![Node.js >= 22](https://img.shields.io/badge/node-%E2%89%A5%2022-brightgreen.svg)](package.json)\n[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)\n[![PRs welcome](https://img."
+    },
+    {
+      "id": 1506145662,
+      "repo": "codejunkie99/rattlecraft",
+      "url": "https://github.com/codejunkie99/rattlecraft",
+      "description": "RattleCraft — layered photo editor with pure Anthropic Rattle core, AnTT formal proofs, and Rune GPU UI",
+      "language": "Rust",
+      "topics": [],
+      "stars": 286,
+      "readme_snippet": "# RattleCraft\n\nRattleCraft is a photo editor with layers, written in Rust. It runs as a desktop window, as a web page, as a command-line\nprogram, and as a server for AI agents (Model Context Protocol, MCP).\n\n![The window of RattleCraft](docs/window/main.png)\n\n| | |\n|---|---|\n| ![Layer style](docs/window/layer-style.png) | ![Camera Raw](docs/window/camera-raw.png) |\n| ![Timeline](docs/window/timeline.png) | ![3D](docs/window/scene3d.png) |\n\n## Functions\n\n- **Documents:** layers, masks, smart objects, adjustment layers and layer styles. RGB, CMYK, Lab and gray with 8, 16 or 32 bits.\n- **Files:** PSD, PSB, PNG, JPEG, TIFF, WebP, SVG, PDF and more. A Photoshop file keeps all bytes that did not change.\n- **Tools:** 54 tools for painting, selection, retouch, shapes and type. The brush uses the pressure and the tilt of a pen.\n- **Filters:** Camera Raw, Liquify, blur, sharpen, shaders and plug-ins.\n- **Motion and 3D:** a timeline with keyframes, video and GIF export, and 3D layers with materia"
     }
   ]
 }
