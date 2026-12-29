@@ -4246,6 +4246,16 @@
       "topics": [],
       "stars": 286,
       "readme_snippet": "# RattleCraft\n\nRattleCraft is a photo editor with layers, written in Rust. It runs as a desktop window, as a web page, as a command-line\nprogram, and as a server for AI agents (Model Context Protocol, MCP).\n\n![The window of RattleCraft](docs/window/main.png)\n\n| | |\n|---|---|\n| ![Layer style](docs/window/layer-style.png) | ![Camera Raw](docs/window/camera-raw.png) |\n| ![Timeline](docs/window/timeline.png) | ![3D](docs/window/scene3d.png) |\n\n## Functions\n\n- **Documents:** layers, masks, smart objects, adjustment layers and layer styles. RGB, CMYK, Lab and gray with 8, 16 or 32 bits.\n- **Files:** PSD, PSB, PNG, JPEG, TIFF, WebP, SVG, PDF and more. A Photoshop file keeps all bytes that did not change.\n- **Tools:** 54 tools for painting, selection, retouch, shapes and type. The brush uses the pressure and the tilt of a pen.\n- **Filters:** Camera Raw, Liquify, blur, sharpen, shaders and plug-ins.\n- **Motion and 3D:** a timeline with keyframes, video and GIF export, and 3D layers with materia"
+    },
+    {
+      "id": 1514342234,
+      "repo": "mallahyari/zir-o-zebar",
+      "url": "https://github.com/mallahyari/zir-o-zebar",
+      "description": "Persian text with its vowels: a web page with two small neural networks, and two fonts",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 22,
+      "readme_snippet": "# Zir o Zebar · زیر و زبر\n\n**Paste Persian text and see its vowels.** Everything runs in your browser: no server, no account, and your text is never sent anywhere.\n\n![Typing in the page: the vowels appear, کند is read konad and then kond, and a tap corrects کرم from kerem to kerm](docs/demo.gif)\n\n[Try it](https://mallahyari.github.io/zir-o-zebar/#en) · [Install the fonts](#install-the-fonts) · [فارسی](README.fa.md)\n\n[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-ffc629?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/mehdiyari)\n\n![The page: a Persian story with red vowel marks and Latin letters under each word](docs/preview.png)\n\nPersian is written without most of its vowels: «کرم» can be *kerm* (worm), *kerem* (cream) or *karam* (generosity). *Zir* and *zebar* are the names of two vowel marks, and \"zir o zebar\" also means \"upside down\".\n\n## What it does\n- Puts vowel marks on the letters, Latin letters under the words, or both.\n- Finds the **ezafe**,"
     }
   ]
 }
