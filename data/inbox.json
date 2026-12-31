@@ -4256,6 +4256,32 @@
       "topics": [],
       "stars": 22,
       "readme_snippet": "# Zir o Zebar · زیر و زبر\n\n**Paste Persian text and see its vowels.** Everything runs in your browser: no server, no account, and your text is never sent anywhere.\n\n![Typing in the page: the vowels appear, کند is read konad and then kond, and a tap corrects کرم from kerem to kerm](docs/demo.gif)\n\n[Try it](https://mallahyari.github.io/zir-o-zebar/#en) · [Install the fonts](#install-the-fonts) · [فارسی](README.fa.md)\n\n[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-ffc629?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/mehdiyari)\n\n![The page: a Persian story with red vowel marks and Latin letters under each word](docs/preview.png)\n\nPersian is written without most of its vowels: «کرم» can be *kerm* (worm), *kerem* (cream) or *karam* (generosity). *Zir* and *zebar* are the names of two vowel marks, and \"zir o zebar\" also means \"upside down\".\n\n## What it does\n- Puts vowel marks on the letters, Latin letters under the words, or both.\n- Finds the **ezafe**,"
+    },
+    {
+      "id": 1451288212,
+      "repo": "dkaraush/tinyasr",
+      "url": "https://github.com/dkaraush/tinyasr",
+      "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "language": "HTML",
+      "topics": [
+        "english",
+        "farsi",
+        "italian",
+        "khmer",
+        "model",
+        "persian",
+        "portuguese",
+        "rust",
+        "spanish",
+        "speech",
+        "speech-recognition",
+        "speech-to-text",
+        "ukrainian",
+        "uzbek",
+        "zipformer"
+      ],
+      "stars": 12417,
+      "readme_snippet": "# tinyasr\n\n**tinyasr** is a lightweight speech recognition library and collection of quantized INT4 Zipformer models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).\n\n**Live Web Demo**: https://dkaraush.github.io/tinyasr/web/\n\n**HuggingFace**: https://huggingface.co/TelegramMessenger/TinyASR\n\n**Full Benchmark**: https://dkaraush.github.io/tinyasr/benchmark.html\n\n<img src=\"benchmark.svg\" width=\"1160\">\n\n### Features\n\n- **Tiny download & memory footprint**: ~30–38 MiB gzipped models covering 75 languages and script variants, taking around 120 MiB in RAM.\n- **Fast on-device inference**: ~48× realtime on Samsung Galaxy Z Fold7, ~155× realtime on Apple Silicon (M5 Pro, 4 threads), ~65× realtime on single-threaded WebAssembly (M5 Pro, relaxed SIMD; ~90×+ with 4 threads in Chrome) in full-context second-pass mode (`beam=4`).\n- **Streaming + second pass**: live streaming "
     }
   ]
 }
