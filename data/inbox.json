@@ -4282,6 +4282,40 @@
       ],
       "stars": 12417,
       "readme_snippet": "# tinyasr\n\n**tinyasr** is a lightweight speech recognition library and collection of quantized INT4 Zipformer models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).\n\n**Live Web Demo**: https://dkaraush.github.io/tinyasr/web/\n\n**HuggingFace**: https://huggingface.co/TelegramMessenger/TinyASR\n\n**Full Benchmark**: https://dkaraush.github.io/tinyasr/benchmark.html\n\n<img src=\"benchmark.svg\" width=\"1160\">\n\n### Features\n\n- **Tiny download & memory footprint**: ~30–38 MiB gzipped models covering 75 languages and script variants, taking around 120 MiB in RAM.\n- **Fast on-device inference**: ~48× realtime on Samsung Galaxy Z Fold7, ~155× realtime on Apple Silicon (M5 Pro, 4 threads), ~65× realtime on single-threaded WebAssembly (M5 Pro, relaxed SIMD; ~90×+ with 4 threads in Chrome) in full-context second-pass mode (`beam=4`).\n- **Streaming + second pass**: live streaming "
+    },
+    {
+      "id": 955147004,
+      "repo": "FreeMovieIR/freemovie-extension-chrome",
+      "url": "https://github.com/FreeMovieIR/freemovie-extension-chrome",
+      "description": "",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 22,
+      "readme_snippet": "<div align=\"center\">\n\n<img src=\"icon128.png\" alt=\"FreeMovie Logo\" width=\"96\" height=\"96\" />\n\n# 🎬 FreeMovie Chrome Extension\n\n**افزونه رسمی مرورگر کروم فیری مووی — کشف سریع تازه‌های سینما و سریال + دریافت مستقیم لینک‌های دانلود از [freemovieir.github.io](https://freemovieir.github.io)**\n\n![Manifest V3](https://img.shields.io/badge/Manifest-V3-3b82f6?style=for-the-badge)\n![Version](https://img.shields.io/badge/Version-2.2.0-facc15?style=for-the-badge&labelColor=111827)\n![Language](https://img.shields.io/badge/Language-فارسی%20%7C%20English-22c55e?style=for-the-badge)\n![No External CDN](https://img.shields.io/badge/Zero%20External%20CDN-CSP%20Safe-6366f1?style=for-the-badge)\n\n[امکانات](#-امکانات-کلیدی) • [نحوه کارکرد](#-اکستنشن-چطور-کار-میکند) • [نصب](#-نحوه-نصب-در-کروم) • [طراحی Stitch](https://stitch.google.com/projects/7017347033150250975) • [ساختار پروژه](#-ساختار-فایلها) • [مجوزها و حریم خصوصی](#-مجوزها-و-حریم-خصوصی)\n\n</div>\n\n---\n\n## معرفی\n\n**FreeMovie Chrome Extension (v2.2.0)** نسخ"
+    },
+    {
+      "id": 1464736212,
+      "repo": "v7lthronyx1/filternet",
+      "url": "https://github.com/v7lthronyx1/filternet",
+      "description": "Bilingual ISP censorship diagnostics (Pure Go + Python), Domestic vs International speedtest, offline HTML forensic report & 11-protocol anti-DPI suite",
+      "language": "Go",
+      "topics": [
+        "censorship",
+        "cross-platform",
+        "dns",
+        "dnscrypt-proxy",
+        "dpi",
+        "golang",
+        "iran",
+        "networking",
+        "python",
+        "sing-box",
+        "speedtest",
+        "wireguard",
+        "xray"
+      ],
+      "stars": 242,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"docs/images/filternet_logo.svg\" alt=\"FilterNet Logo\" width=\"124\" height=\"124\">\n</p>\n\n<h1 align=\"center\">FilterNet v3.2.0 (فیلترنت)</h1>\n\n<p align=\"center\">\n  <strong>Cross-Platform Desktop Studio (Windows, Linux, macOS) · Multi-Panel Server Auto-Tuner (3x-ui / Marzban / Marzneshin / PasarGuard / Hiddify / VPS SSH) · Jan 2027 TCP Byte-Quota &amp; ASN-Bound SNI Whitelist Forensics · IPv6 &amp; ICMP+WireGuard Bypass Generator · Zero-Dependency Go &amp; Python</strong>\n</p>\n\n<p align=\"center\">\n  <strong>نسخه ۳.۲.۰ فیلترنت: تشخیص سقف بایت ~۱.۲ تا ۱.۴ کیلوبایت TCP و وایت‌لیست SNI مقید به ASN · تست لینک‌های IPv6 و تشخیص قفل پس از دست‌دادن (`quota_frozen`) · پریست `gfw-tcp-quota-2027` و مولد اسکریپت `ICMP + WireGuard` · رفع سقوط `MSS=48B` در کرنل لینوکس</strong>\n</p>\n\n<p align=\"center\">\n  Built by <strong>Aiden Azad</strong> — <a href=\"https://github.com/v7lthronyx1\">V7lthronyx</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#english\">English Guide</a> ·\n  <a href=\"#pers"
     }
   ]
 }
